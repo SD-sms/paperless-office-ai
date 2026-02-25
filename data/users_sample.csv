@@ -1,0 +1,4 @@
+user,role,pref_color,pref_duplex
+Admin_user1,Admin,0,1
+CSE_user2,Student,0,1
+Library_user3,Staff,0,1
